@@ -1,0 +1,17 @@
+Khelbaadi settlement reconciliation - Kaudi Pay (fictional)
+settlements up to 2026-12-14
+report lines 21
+MATCHED 9
+FEE_MISMATCH 2
+AMOUNT_MISMATCH 1
+DUPLICATE_IN_SETTLEMENT 1
+IN_TRANSIT 4
+MISSING_IN_SETTLEMENT 2
+NOT_IN_APP 2
+payments in app ₹15,757.00
+refunds in app ₹3,751.00
+settled gross ₹11,462.00
+fees ₹283.84
+GST on fees ₹51.08
+net settled ₹11,127.08
+in transit ₹1,644.00
